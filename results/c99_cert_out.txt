@@ -1,0 +1,14 @@
+geom_drop_boxes=180
+kernel_gain_boxes=64
+barta_pinning_boxes=49
+sample_geom_k1_s1_t05=[0x1.aaaaaaaaaaaaap-1, 0x1.aaaaaaaaaaaacp-1]
+sample_geom_k1_s2_t05=[0x1.147ae147ae147p-1, 0x1.147ae147ae148p-1]
+sample_kernel_lo=[0x1.78b56362cef2dp-3, 0x1.78b56362cef42p-3]
+sample_kernel_hi=[0x1.5b32caf05cecfp-2, 0x1.5b32caf05cee7p-2]
+sample_bprime_minus_invR2_R1_r05_10=[-0x1.47ae147ae147bp+1, -0x1.ap-3]
+control_pass=1
+sabotage_1_k0_rejected=1
+sabotage_2_swap_sS_rejected=1
+sabotage_3_reverse_xy_fixed_weights_rejected=1
+sabotage_4_equal_kernel_rejected=1
+sabotage_5_r0_boundary_rejected=1

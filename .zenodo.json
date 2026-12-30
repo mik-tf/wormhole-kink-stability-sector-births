@@ -1,0 +1,33 @@
+{
+  "title": "All-Radius Stability, Monotone Ground Pinning, and Exact Nonzero-Sector Birth Sequence for Centered Sine-Gordon and Quartic Kinks on a Catenoid Throat",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/wormhole-kink-stability-sector-births",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We classify the linear stability and complete nonzero angular-sector discrete spectrum of centered static kinks on the two-dimensional catenoid / Ellis wormhole surface ds^2 = dr^2 + (R^2 + r^2) dtheta^2 (R &gt; 0) for both sine-Gordon (M^2 = 1) and phi^4 (M^2 = 4). Physical-r flux comparison proves that the unique odd increasing kink phi_R(r) decreases strictly with R on (0, infinity), so its potential well D_R(r) deepens strictly toward D_flat(r). Conformal Barta factorization proves strict positivity in every Fourier sector m in Z, with radial ground pinning 0 &lt; omega_0^2(R) &lt; min(M^2, 1/R^2) strictly decreasing in R. In conformal coordinate z = asinh(r/R), the Birman-Schwinger depth mu_0(R) increases continuously and strictly from 0 to infinity, and every nonzero sector m &gt;= 1 admits an exact ordered birth sequence: 1 even critical radius for sine-Gordon and 2 ordered radii (even then odd) for phi^4, strictly increasing in m. Five core lemmas are formalized in Lean 4.36.0 (zero sorry, standard axioms only), paired with a zero-libm IEEE-754 C99 interval certifier (-O0 == -O2 == UBSan) and high-precision spectral checks.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "catenoid",
+    "Ellis wormhole",
+    "sine-Gordon kink",
+    "phi4 kink",
+    "Birman-Schwinger principle",
+    "spectral stability",
+    "ground pinning",
+    "threshold resonances"
+  ],
+  "language": "eng"
+}

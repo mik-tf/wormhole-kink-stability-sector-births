@@ -1,0 +1,10 @@
+# Adversarial Boundary-Hypothesis Scan (MT-425)
+
+All checks below were generated directly from the verified numerical/symbolic run in `code/verify_wormhole_kink.py` (with explicit tolerance checks enabled):
+1. Small-throat boundary R = 0.05 (conformal domains Z=8.0, N=801 and Z=10.0, N=2001, truncated profile clamped where R sinh z > 35): mu_0^SG(0.05) = 0.013595 > 0, mu_0^phi4(0.05) = 0.173052 > 0, and m = 1 physical 5-level bound counts at R=0.05 are (0, 0).
+2. Large-throat boundary R = 10.0 (pinning L=40.0, dr=0.02) and R = 100.0 (L=24.0, N=961): radial pinning satisfies w0_SG^2(10) = 0.009766 < 0.01 and w0_phi4^2(10) = 0.009906 < 0.01, m = 1 physical 5-level counts at R=10 (L=30.0, N=1501) are (1, 2), and R = 100 profiles match the exact flat kinks within 5e-4 tolerance.
+3. Sector boundary m = 0 vs m >= 1 (SymPy algebraic deduction from closed-form expressions; separate from finite C99 interval boxes): at m = 0, geom(0, s, t) = (2s - t)/(4(s+t)^2) violates both the 3/(4(S+t)) lower cap and strict R-monotonicity; for m >= 1, C_m >= 3/(4(s+t)) > 0 and d_s C_m < 0 pointwise.
+4. Barta derivative boundary r = 0 vs r > 0 (SymPy algebraic deduction, with separate C99 interval checks on 49 boxes): at r = 0, b'(0) = 1/R^2 (equality); for r > 0, b'(r) - 1/R^2 = -r^2(3R^2+r^2)/(R^2(R^2+r^2)^2) < 0 strictly.
+5. Birth threshold consistency R = R_{m,j} +/- 0.03: evaluated via the lowest 5 tridiagonal physical-r eigenvalues with 10^-6 margin, discrete counts step from 0 to 1 (SG) and 0 to 1 to 2 (phi4) across m = 1, 2, 3.
+
+Status: PASS

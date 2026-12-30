@@ -1,0 +1,60 @@
+=== [1] SYMPY EXACT ALGEBRAIC IDENTITIES ===
+geom(k,S,t) - 3/(4*(S+t)) = (4*S*k - S + 4*k*t0 - 4*t0)/(4*(S + t0)**2) [residual=0]
+geom(k,s,t) - geom(k,S,t) = -(-S + s)*(4*S*k*s + 4*S*k*t0 + 2*S*s - S*t0 + 4*k*s*t0 + 4*k*t0**2 - s*t0 - 4*t0**2)/(4*(S + t0)**2*(s + t0)**2) [residual=0]
+2*(s+t)^3 * d_s C_m = -2*m**2*s - 2*m**2*t0 - s + 2*t0 [residual=0]
+Conjugated curvature potential C_0 = (2*R**2 - x**2)/(4*(R**2 + x**2)**2) [residual=0]
+b'(r) - 1/R^2 = -x**2*(3*R**2 + x**2)/(R**2*(R**2 + x**2)**2) [residual=0]
+(a^2)_z = R**2*sinh(2*z) [residual=0]
+
+=== [2] FIXED-r PROFILE MONOTONICITY & FLAT LIMIT ===
+sg  : R=100 vs flat exact max err = 1.416e-04 (< 5e-4 tol PASS)
+  R= 0.05 ->   0.20: max(phi2-phi1)=-1.102e-06, min(D2-D1)=+2.739e-12
+  R= 0.20 ->   0.50: max(phi2-phi1)=-1.500e-06, min(D2-D1)=+5.678e-12
+  R= 0.50 ->   1.00: max(phi2-phi1)=-1.951e-06, min(D2-D1)=+1.075e-11
+  R= 1.00 ->   2.00: max(phi2-phi1)=-2.990e-06, min(D2-D1)=+2.386e-11
+  R= 2.00 ->   5.00: max(phi2-phi1)=-5.642e-06, min(D2-D1)=+6.939e-11
+  R= 5.00 ->  10.00: max(phi2-phi1)=-4.727e-06, min(D2-D1)=+8.264e-11
+  R=10.00 -> 100.00: max(phi2-phi1)=-5.261e-06, min(D2-D1)=+1.183e-10
+phi4: R=100 vs flat exact max err = 4.822e-05 (< 5e-4 tol PASS)
+  R= 0.05 ->   0.20: max(phi2-phi1)=-3.305e-12, min(D2-D1)=+3.966e-11
+  R= 0.20 ->   0.50: max(phi2-phi1)=-5.101e-12, min(D2-D1)=+6.121e-11
+  R= 0.50 ->   1.00: max(phi2-phi1)=-6.929e-12, min(D2-D1)=+8.314e-11
+  R= 1.00 ->   2.00: max(phi2-phi1)=-1.034e-11, min(D2-D1)=+1.241e-10
+  R= 2.00 ->   5.00: max(phi2-phi1)=-1.839e-11, min(D2-D1)=+2.207e-10
+  R= 5.00 ->  10.00: max(phi2-phi1)=-1.490e-11, min(D2-D1)=+1.788e-10
+  R=10.00 -> 100.00: max(phi2-phi1)=-1.623e-11, min(D2-D1)=+1.948e-10
+
+=== [3] PHYSICAL m=0 GROUND PINNING & CONFORMAL CALIBRATION mu0(R) (INDEPENDENT DOMAIN & MESH CHECKS) ===
+-- sg (M^2=1.0) --
+  R=0.15 (L=112.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=0.995045 (dL=4.3e-09, dx=2.2e-07) < cap=1.000000, mu0(R)=0.044626 (dZ=1.5e-09, dz=5.3e-08)
+  R=0.25 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=0.962827 (dL=2.1e-09, dx=4.0e-06) < cap=1.000000, mu0(R)=0.089620 (dZ=1.8e-09, dz=1.1e-07)
+  R=0.40 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=0.855312 (dL=1.7e-13, dx=8.2e-06) < cap=1.000000, mu0(R)=0.187133 (dZ=1.1e-09, dz=2.5e-07)
+  R=0.70 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=0.606133 (dL=1.0e-12, dx=6.4e-06) < cap=1.000000, mu0(R)=0.502560 (dZ=1.2e-10, dz=7.3e-07)
+  R=1.00 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=0.429714 (dL=1.0e-12, dx=3.8e-06) < cap=1.000000, mu0(R)=0.990827 (dZ=4.7e-12, dz=1.5e-06)
+  R=1.50 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=0.262016 (dL=1.5e-12, dx=1.7e-06) < cap=0.444444, mu0(R)=2.205032 (dZ=7.5e-13, dz=3.2e-06)
+  R=2.50 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=0.122877 (dL=1.1e-12, dx=5.1e-07) < cap=0.160000, mu0(R)=6.154141 (dZ=1.7e-12, dz=8.3e-06)
+-- phi4 (M^2=4.0) --
+  R=0.15 (L=112.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=3.003340 (dL=2.0e-12, dx=6.9e-05) < cap=4.000000, mu0(R)=0.361142 (dZ=1.5e-09, dz=6.1e-07)
+  R=0.25 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=2.400249 (dL=4.6e-12, dx=7.2e-05) < cap=4.000000, mu0(R)=0.581125 (dZ=3.1e-10, dz=1.2e-06)
+  R=0.40 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=1.717891 (dL=1.4e-13, dx=4.7e-05) < cap=4.000000, mu0(R)=1.014488 (dZ=1.7e-11, dz=2.6e-06)
+  R=0.70 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=0.968658 (dL=7.2e-13, dx=1.8e-05) < cap=2.040816, mu0(R)=2.349163 (dZ=3.2e-12, dz=7.1e-06)
+  R=1.00 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=0.611810 (dL=7.8e-13, dx=8.6e-06) < cap=1.000000, mu0(R)=4.376564 (dZ=2.2e-14, dz=1.4e-05)
+  R=1.50 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=0.334520 (dL=1.4e-12, dx=3.4e-06) < cap=0.444444, mu0(R)=9.351873 (dZ=4.3e-12, dz=3.0e-05)
+  R=2.50 (L= 48.0, dr=0.01; Z=10.5, dz=0.005): omega0^2=0.140898 (dL=5.6e-13, dx=1.0e-06) < cap=0.160000, mu0(R)=25.322255 (dZ=5.2e-12, dz=8.2e-05)
+
+=== [4] NONZERO-SECTOR TRIDIAGONAL ROOT SEARCH (N=801 vs N=1601 ON Z=8.0, PLUS Z=10.0 CHECK; PHYSICAL-r 5-LEVEL CONSISTENCY CHECK) ===
+-- sg --
+  m=1 (even): R_801=1.004755, R_1601=1.004754, dZ(10-8)=2.8e-12, phys_count_5eig(-/+0.03)=(0 -> 1)
+  m=2 (even): R_801=2.018633, R_1601=2.018631, dZ(10-8)=4.8e-13, phys_count_5eig(-/+0.03)=(0 -> 1)
+  m=3 (even): R_801=3.018738, R_1601=3.018736, dZ(10-8)=1.1e-13, phys_count_5eig(-/+0.03)=(0 -> 1)
+-- phi4 --
+  m=1 (even): R_801=0.395680, R_1601=0.395679, dZ(10-8)=4.4e-12, phys_count_5eig(-/+0.03)=(0 -> 1)
+  m=1 (odd ): R_801=0.786915, R_1601=0.786915, dZ(10-8)=1.1e-11, phys_count_5eig(-/+0.03)=(1 -> 2)
+  m=2 (even): R_801=0.951439, R_1601=0.951438, dZ(10-8)=1.1e-13, phys_count_5eig(-/+0.03)=(0 -> 1)
+  m=2 (odd ): R_801=1.893507, R_1601=1.893538, dZ(10-8)=1.1e-12, phys_count_5eig(-/+0.03)=(1 -> 2)
+  m=3 (even): R_801=1.470278, R_1601=1.470275, dZ(10-8)=1.8e-14, phys_count_5eig(-/+0.03)=(0 -> 1)
+  m=3 (odd ): R_801=2.931204, R_1601=2.931334, dZ(10-8)=4.4e-13, phys_count_5eig(-/+0.03)=(1 -> 2)
+
+=== [5] ADVERSARIAL BOUNDARY SCAN CHECKS (GENERATED FROM COMPUTED RUNS) ===
+R=0.05 small-throat check (Z=8.0, N=801 vs Z=10.0, N=2001): mu0_sg=0.013595, mu0_p4=0.173052, m=1 counts=(0, 0)
+R=10.0 large-throat check (L=40.0, dr=0.02): w0_sg=0.009766 < 0.01, w0_p4=0.009906 < 0.01, m=1 counts=(1, 2)
