@@ -2,7 +2,7 @@
 title: "All-Radius Stability, Monotone Ground Pinning, and Exact Nonzero-Sector Birth Sequence for Centered Sine-Gordon and Quartic Kinks on a Catenoid Throat"
 author: "Michaël Perreault"
 description: "All-radius linear stability, monotone radial ground pinning, universal conformal Birman-Schwinger calibration, and exact nonzero angular-sector bound-state birth counts for centered sine-Gordon and phi^4 kinks on a catenoid / Ellis wormhole surface."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35B35, 35P15, 35Q51, 58J50, 81T20.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25840109](https://doi.org/10.5281/zenodo.25840109). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -411,7 +411,7 @@ Three scope boundaries apply to these results. First, Theorem 1.1 treats the cen
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/wormhole-kink-stability-sector-births; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/wormhole-kink-stability-sector-births (DOI: 10.5281/zenodo.25840109).
 
 The Lean 4 formalization resides in `lean/` (`Core.lean`, `Challenge.lean`, `AxiomsCheck.lean`), the zero-libm IEEE-754 C99 interval certifier and Python verification reside in `code/` (`wormhole_kink_cert.c`, `run_cert.sh`, `replay.sh`, `verify_wormhole_kink.py`), figure scripts reside in `figures/` and `intro/figures/`, and recorded verification outputs and SHA-256 digests reside in `results/` (`c99_cert_out.txt` holds the interval-certified C99 output; `python_verification.txt` and `boundary_scan.txt` hold the SymPy/SciPy diagnostic logs). Run `bash code/replay.sh quick` (or `all`) for C99 and numerical reproduction, and `lake build WormholeKink && lake env lean AxiomsCheck.lean` inside `lean/` to verify the Lean 4 proofs.
 

@@ -2,7 +2,7 @@
 title: "When a Curved Throat Traps Waves: Stability and Mode Births of Kinks on a Catenoid"
 author: "Michaël Perreault"
 description: "A plain-English companion to the proof of all-radius linear stability, monotone radial ground pinning, and the exact nonzero angular-sector bound-state birth sequence for centered sine-Gordon and phi^4 kinks on a catenoid / Ellis wormhole throat."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** catenoid, Ellis wormhole, sine-Gordon kink, $\phi^4$ kink, spectral stability, ground pinning, threshold resonances.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25840109](https://doi.org/10.5281/zenodo.25840109). Preprint. CC BY 4.0.*
 
 # Pinning a kink to a curved throat {#sec.intro}
 

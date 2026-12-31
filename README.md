@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25840109.svg)](https://doi.org/10.5281/zenodo.25840109)
 
 Rigorous stability, monotone radial ground pinning, conformal Birman-Schwinger calibration, and complete nonzero angular-sector bound-state birth classification for centered sine-Gordon (`M^2 = 1`) and `phi^4` (`M^2 = 4`) kinks on the two-dimensional catenoid / Ellis wormhole surface `ds^2 = dr^2 + (R^2 + r^2) dtheta^2` (`R > 0`).
 
